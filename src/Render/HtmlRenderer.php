@@ -84,6 +84,10 @@ final class HtmlRenderer
         // has to emit half a tag.
         $inTable = false;
 
+        // The title, image and fields of one product share a wrapper, so a
+        // multi-column catalog can keep the product whole in one column.
+        $product = 0;
+
         foreach ($document->blocks as $block) {
             if (! $block instanceof Block) {
                 continue;
@@ -94,6 +98,20 @@ final class HtmlRenderer
             if ($inTable && Block::ROW !== $block->type && ! $opensTable) {
                 $out[]   = '</tbody></table>';
                 $inTable = false;
+            }
+
+            $blockProduct = Block::ROW === $block->type ? 0 : (int) $block->get('product_id', 0);
+
+            if ($blockProduct !== $product) {
+                if ($product > 0) {
+                    $out[] = '</div>';
+                }
+
+                if ($blockProduct > 0) {
+                    $out[] = '<div class="folio-product">';
+                }
+
+                $product = $blockProduct;
             }
 
             $html = match ($block->type) {
@@ -118,6 +136,10 @@ final class HtmlRenderer
             }
 
             $out[] = $html;
+        }
+
+        if ($product > 0) {
+            $out[] = '</div>';
         }
 
         if ($inTable) {

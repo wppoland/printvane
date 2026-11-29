@@ -176,6 +176,9 @@ body.folio-document {
 
 /* Catalog grid ------------------------------------------------------------ */
 
+/* A whole product stays in one column; the inner rules still hold for a
+   product taller than a column. */
+.folio--catalog .folio-product,
 .folio--catalog .folio-title,
 .folio--catalog .folio-image,
 .folio--catalog .folio-fields {
