@@ -2,9 +2,10 @@
 # This file is distributed under the GPL-2.0-or-later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Printvane - Product Sheets, Catalogs and Price Lists for WooCommerce 1.0.3\n"
+"Project-Id-Version: Printvane - Product Sheets, Catalogs and Price Lists for "
+"WooCommerce 1.0.3\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/printvane\n"
-"POT-Creation-Date: 2026-10-01T17:28:28+00:00\n"
+"POT-Creation-Date: 2026-12-04T13:46:50+00:00\n"
 "PO-Revision-Date: 2026-10-01T17:28:28+00:00\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -12,7 +13,8 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+"Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 "
+"|| n%100>=20) ? 1 : 2);\n"
 "X-Domain: printvane\n"
 "X-Generator: WP-CLI 2.12.0\n"
 
@@ -32,8 +34,8 @@ msgid ""
 "Print a product sheet, a whole category catalog or a price list straight "
 "from your shop, and save it as PDF from your browser."
 msgstr ""
-"Drukuj kartę produktu, katalog całej kategorii lub cennik prosto ze sklepu i"
-" zapisz go jako PDF w przeglądarce."
+"Drukuj kartę produktu, katalog całej kategorii lub cennik prosto ze sklepu i "
+"zapisz go jako PDF w przeglądarce."
 
 #. Author of the plugin
 #: printvane.php
@@ -53,15 +55,15 @@ msgstr "Printvane wymaga aktywnego WooCommerce."
 msgid "Print"
 msgstr "Drukuj"
 
-#: src/Admin/Settings.php:44
+#: src/Admin/Settings.php:47 src/Admin/Settings.php:56
 msgid "Printvane Settings"
 msgstr "Ustawienia Printvane"
 
-#: src/Admin/Settings.php:45 src/Admin/Settings.php:119
+#: src/Admin/Settings.php:57 src/Admin/Settings.php:131
 msgid "Printvane"
 msgstr "Printvane"
 
-#: src/Admin/Settings.php:121
+#: src/Admin/Settings.php:133
 msgid ""
 "Print a product sheet, a category catalog or a price list. Use your "
 "browser's print dialog to save any of them as a PDF."
@@ -69,87 +71,87 @@ msgstr ""
 "Drukuj kartę produktu, katalog kategorii lub cennik. Każdy z nich zapiszesz "
 "jako PDF w oknie drukowania przeglądarki."
 
-#: src/Admin/Settings.php:127
+#: src/Admin/Settings.php:139
 msgid "Preview the whole-shop catalog"
 msgstr "Podgląd katalogu całego sklepu"
 
-#: src/Admin/Settings.php:131
+#: src/Admin/Settings.php:143
 msgid "Preview the price list"
 msgstr "Podgląd cennika"
 
-#: src/Admin/Settings.php:138
+#: src/Admin/Settings.php:150
 msgid "Where the links appear"
 msgstr "Gdzie pojawiają się linki"
 
-#: src/Admin/Settings.php:141
+#: src/Admin/Settings.php:153
 msgid "On the product page"
 msgstr "Na stronie produktu"
 
-#: src/Admin/Settings.php:142
+#: src/Admin/Settings.php:154
 msgid "On shop and category pages"
 msgstr "Na stronie sklepu i stronach kategorii"
 
-#: src/Admin/Settings.php:146
+#: src/Admin/Settings.php:158
 msgid "What each document shows"
 msgstr "Co pokazuje każdy dokument"
 
-#: src/Admin/Settings.php:149 src/Service/Texts.php:36
+#: src/Admin/Settings.php:161 src/Service/Texts.php:36
 msgid "Product sheet"
 msgstr "Karta produktu"
 
-#: src/Admin/Settings.php:150 src/Service/Texts.php:37
+#: src/Admin/Settings.php:162 src/Service/Texts.php:37
 msgid "Catalog"
 msgstr "Katalog"
 
-#: src/Admin/Settings.php:151 src/Service/Texts.php:38
+#: src/Admin/Settings.php:163 src/Service/Texts.php:38
 msgid "Price list"
 msgstr "Cennik"
 
-#: src/Admin/Settings.php:155
+#: src/Admin/Settings.php:167
 msgid "Catalog columns"
 msgstr "Kolumny katalogu"
 
-#: src/Admin/Settings.php:161
+#: src/Admin/Settings.php:173
 msgid "Columns are applied when printing, not on screen."
 msgstr "Kolumny są stosowane przy drukowaniu, nie na ekranie."
 
-#: src/Admin/Settings.php:166
+#: src/Admin/Settings.php:178
 msgid "Header and footer"
 msgstr "Nagłówek i stopka"
 
-#: src/Admin/Settings.php:169
+#: src/Admin/Settings.php:181
 msgid "Show a logo"
 msgstr "Pokaż logo"
 
-#: src/Admin/Settings.php:173
+#: src/Admin/Settings.php:185
 msgid "Logo attachment ID"
 msgstr "ID załącznika logo"
 
-#: src/Admin/Settings.php:179
+#: src/Admin/Settings.php:191
 msgid ""
 "The media library ID of the image to print in the header. Leave at 0 for "
 "none."
 msgstr ""
-"ID obrazka z biblioteki mediów, który ma być drukowany w nagłówku. Zostaw 0,"
-" aby go nie drukować."
+"ID obrazka z biblioteki mediów, który ma być drukowany w nagłówku. Zostaw 0, "
+"aby go nie drukować."
 
-#: src/Admin/Settings.php:183
+#: src/Admin/Settings.php:195
 msgid "Show the shop name"
 msgstr "Pokaż nazwę sklepu"
 
-#: src/Admin/Settings.php:184
+#: src/Admin/Settings.php:196
 msgid "Show the date the document was printed"
 msgstr "Pokaż datę wydruku dokumentu"
 
-#: src/Admin/Settings.php:185
+#: src/Admin/Settings.php:197
 msgid "Show how many products the document holds"
 msgstr "Pokaż liczbę produktów w dokumencie"
 
-#: src/Admin/Settings.php:189
+#: src/Admin/Settings.php:201
 msgid "Footer note"
 msgstr "Notka w stopce"
 
-#: src/Admin/Settings.php:196
+#: src/Admin/Settings.php:208
 msgid ""
 "Printed at the end of every document. Prices valid until, terms, contact "
 "details."
@@ -157,29 +159,27 @@ msgstr ""
 "Drukowana na końcu każdego dokumentu. Termin ważności cen, warunki, dane "
 "kontaktowe."
 
-#: src/Admin/Settings.php:201
+#: src/Admin/Settings.php:213
 msgid "Wording"
 msgstr "Teksty"
 
-#: src/Admin/Settings.php:203
+#: src/Admin/Settings.php:215
 msgid ""
 "Leave a field empty to use the translated default for your site language."
-msgstr ""
-"Zostaw pole puste, aby użyć domyślnego tłumaczenia dla języka witryny."
+msgstr "Zostaw pole puste, aby użyć domyślnego tłumaczenia dla języka witryny."
 
-#: src/Admin/Settings.php:229
+#: src/Admin/Settings.php:241
 msgid "Enabled"
 msgstr "Włączone"
 
-#. translators: 1: products on this part, 2: part number, 3: total parts, 4:
-#. products in total.
-#: src/Render/HtmlRenderer.php:186
+#. translators: 1: products on this part, 2: part number, 3: total parts, 4: products in total.
+#: src/Render/HtmlRenderer.php:208
 #, php-format
 msgid "End of document: %1$d products, part %2$d of %3$d, %4$d in total."
 msgstr "Koniec dokumentu: %1$d produktów, część %2$d z %3$d, łącznie %4$d."
 
 #. translators: %d: number of products in the document.
-#: src/Render/HtmlRenderer.php:194
+#: src/Render/HtmlRenderer.php:216
 #, php-format
 msgid "End of document: %d product."
 msgid_plural "End of document: %d products."
@@ -276,3 +276,9 @@ msgstr "Ten dokument jest niedostępny."
 #, php-format
 msgid "Next part (%d)"
 msgstr "Następna część (%d)"
+
+#. translators: %s: link to the privacy notice
+#: src/Admin/Settings.php:308
+#, php-format
+msgid "What this plugin stores and sends is described at %s."
+msgstr ""
