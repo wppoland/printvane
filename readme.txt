@@ -89,6 +89,12 @@ The document is never cached. Prices can differ per customer, so caching one per
 3. Printable price list.
 4. Settings under WooCommerce > Printvane: where the links appear and what each document shows.
 
+== Privacy ==
+
+Printvane stores its settings in your WordPress database and builds documents on request without saving them; it sets no cookies and sends no data off-site.
+
+Full details: [plogins.com/printvane/privacy/](https://plogins.com/printvane/privacy/)
+
 == Changelog ==
 
 = 1.0.9 =
