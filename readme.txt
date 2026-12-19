@@ -46,6 +46,8 @@ A document holds at most 200 products. Past that, Printvane paginates: you get "
 * **Plugin page**: [plogins.com/printvane/](https://plogins.com/printvane/)
 * **Bug reports and feature requests**: [github.com/wppoland/printvane/issues](https://github.com/wppoland/printvane/issues)
 
+Reporting a security issue: email security@wppoland.com, and under our [coordinated disclosure policy](https://plogins.com/security/) we acknowledge reports within 72 hours, assess within 5 working days, and aim to patch or withdraw a confirmed critical issue within 7 days. Security updates are provided for 5 years from the release of each major version.
+
 == Installation ==
 
 1. Install and activate the plugin. WooCommerce must be active.
